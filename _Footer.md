@@ -1,0 +1,1 @@
+Tip Calculator · [Live app](https://t605.github.io/TipCalculator/) · [API docs](https://tip-calculator-api.yeruhi.workers.dev/v1/docs) · [Repository](https://github.com/t605/TipCalculator)
